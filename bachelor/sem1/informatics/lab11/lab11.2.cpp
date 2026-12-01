@@ -182,7 +182,7 @@ struct DoubleList {
         }
     }
 
-    // Сортировка вставками
+    // Сортировка вставками`
     void insertionSort(bool ascending) {
         DoubleNode* sorted = nullptr;                // начало нового, отсортированного списка
         DoubleNode* current = head;
